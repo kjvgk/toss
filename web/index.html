@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d5a49">
+<meta name="apple-mobile-web-app-title" content="Toss">
+<meta name="format-detection" content="telephone=no">
+<title>Toss</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main id="app" hidden>
+  <section class="court" id="court" aria-label="Your devices">
+    <header>
+      <h1>Toss</h1>
+      <button class="quiet" id="open-devices">Devices</button>
+    </header>
+    <div class="lines" aria-hidden="true"></div>
+    <svg id="arcs" aria-hidden="true"></svg>
+    <div id="peers"></div>
+    <div id="first" hidden></div>
+    <div id="me"></div>
+  </section>
+  <section class="log" aria-label="Transfers">
+    <div id="held" hidden></div>
+    <p id="offline" role="status" hidden>Can't reach your PC. Check that it's awake, Toss is running, and you're on the same Wi-Fi.</p>
+    <h2>Transfers</h2>
+    <ul id="transfers"></ul>
+    <p id="empty"></p>
+  </section>
+</main>
+
+<main id="join" hidden>
+  <form id="join-form">
+    <img src="icon.svg" alt="" width="72" height="72">
+    <h1>Pair this device</h1>
+    <p>Open Toss on your PC, choose <b>Devices</b>, and type the six digits shown there.</p>
+    <input id="code" inputmode="numeric" autocomplete="off" maxlength="7" aria-label="Six-digit code" placeholder="000 000">
+    <button class="main">Pair</button>
+    <p id="join-error" role="alert"></p>
+  </form>
+</main>
+
+<input type="file" id="picker" multiple hidden>
+
+<dialog id="text-dialog" aria-labelledby="text-title">
+  <form method="dialog">
+    <h2 id="text-title">Send text</h2>
+    <textarea id="text" rows="6" placeholder="Type or paste a message or link"></textarea>
+    <div class="row"><button value="no" formnovalidate>Cancel</button><button class="main" value="yes">Send text</button></div>
+  </form>
+</dialog>
+
+<dialog id="devices-dialog" aria-label="Devices"><div id="devices-body"></div></dialog>
+
+<dialog id="viewer" aria-label="Photos and videos">
+  <div class="bar"><span id="viewer-tip"></span><button data-close>Close</button></div>
+  <div id="slides"></div>
+</dialog>
+
+<div id="toast" role="status"></div>
+</body>
+</html>
