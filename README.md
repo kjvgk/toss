@@ -4,7 +4,7 @@ Send photos, files, links and text between a Windows PC, iPhone and iPad over yo
 `Toss.exe` runs on the PC. The iPhone and iPad use it in Safari, with nothing to install.
 
 ## Set up
-1. Download [Toss.zip](https://github.com/kjvgk/toss/raw/main/Toss.zip), choose **Extract All**, put `Toss.exe` somewhere permanent and open it. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway** (the app isn't code-signed).
+1. Download [Toss.exe](https://github.com/kjvgk/toss/raw/main/Toss.exe) (or [Toss.zip](https://github.com/kjvgk/toss/raw/main/Toss.zip) if your browser blocks it, then **Extract All**). Put `Toss.exe` somewhere permanent and open it. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway** (the app isn't code-signed).
 2. When Windows Firewall asks, choose **Allow**.
 3. Scan the QR code with the iPhone and iPad cameras. Keep all devices on the same Wi-Fi.
 4. Optional: **Devices > Start with Windows**.
